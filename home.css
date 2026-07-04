@@ -1,0 +1,80 @@
+
+
+.hero { background-color: var(--color-navy); padding: 72px 0; }
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-text { max-width: 560px; }
+
+.hero-tag {
+  display: inline-block;
+  background: rgba(255, 117, 31, 0.15);
+  color: var(--color-orange);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 20px;
+}
+
+.hero-text h1 { color: #fff; font-size: 2.6rem; margin-bottom: 18px; }
+.hero-text h1 span { color: var(--color-orange); }
+
+.hero-text p { color: #A9B0BC; font-size: 1rem; margin-bottom: 28px; max-width: 460px; }
+
+.hero-buttons { display: flex; gap: 14px; flex-wrap: wrap; }
+
+.hero-visual { color: #fff; opacity: 0.9; width: 220px; flex-shrink: 0; }
+
+.hero-visual svg { width: 100%; height: auto; display: block; }
+
+.categories h2 { margin-bottom: 40px; }
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+}
+
+.category-item { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
+
+.category-icon {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background-color: var(--color-blue);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform .2s ease;
+}
+
+.category-icon svg { width: 30px; height: 30px; }
+
+.category-item:hover .category-icon { transform: translateY(-4px); }
+
+.category-item p { font-weight: 700; font-size: 0.85rem; color: var(--color-text); }
+
+.offers { background-color: var(--color-bg-alt); }
+
+.build-banner { background-color: var(--color-blue); padding: 48px 0; }
+.build-banner-title { color: #fff; font-weight: 800; font-size: 1.3rem; margin-bottom: 8px; }
+.build-banner-sub { color: rgba(255,255,255,0.85); font-size: 0.95rem; }
+
+@media (max-width: 900px) {
+  .hero-inner { flex-direction: column; text-align: center; }
+  .hero-text { max-width: 100%; }
+  .hero-buttons { justify-content: center; }
+  .hero-text p { margin-left: auto; margin-right: auto; }
+  .category-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 560px) {
+  .category-grid { grid-template-columns: repeat(2, 1fr); }
+}
